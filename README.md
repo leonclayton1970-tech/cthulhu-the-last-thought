@@ -80,8 +80,9 @@ say how it went.
 
 ## Licence
 
-The code is MIT (`LICENSE`). The art, music and design documents are CC BY-NC 4.0
-(`LICENSE-ASSETS.md`): share and adapt them, with credit, but not for sale.
+The code is MIT (`LICENSE`): everything in `src/` and `tools/`, and the Makefile. The
+art, music and design documents are CC BY-NC 4.0 (`LICENSE-ASSETS.md`): share and adapt
+them, with credit, but not for sale.
 
 ## Thanks and notices
 
