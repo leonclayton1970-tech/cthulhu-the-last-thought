@@ -1,0 +1,1381 @@
+{
+ "investigator_walk.png": {
+  "cell": [
+   32,
+   32
+  ],
+  "rows": 8,
+  "columns": 4,
+  "row_meaning": [
+   "U",
+   "UR",
+   "R",
+   "DR",
+   "D",
+   "DL",
+   "L",
+   "UL"
+  ],
+  "anchor": {
+   "foot_row": 30,
+   "centre_x": 16
+  },
+  "scale": 0.7,
+  "rows_detail": [
+   {
+    "direction": "U",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       257,
+       402,
+       286,
+       445
+      ],
+      "figure_box": [
+       259,
+       405,
+       284,
+       444
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       105,
+       402,
+       135,
+       445
+      ],
+      "figure_box": [
+       106,
+       404,
+       133,
+       444
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "repeat",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       257,
+       402,
+       286,
+       445
+      ],
+      "figure_box": [
+       259,
+       405,
+       284,
+       444
+      ],
+      "mirrored": false,
+      "repeat_of": 0
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       296,
+       405,
+       326,
+       445
+      ],
+      "figure_box": [
+       298,
+       405,
+       324,
+       444
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "UR",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       102,
+       444,
+       134,
+       485
+      ],
+      "figure_box": [
+       104,
+       446,
+       132,
+       484
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       219,
+       444,
+       251,
+       485
+      ],
+      "figure_box": [
+       221,
+       445,
+       249,
+       484
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       178,
+       444,
+       212,
+       485
+      ],
+      "figure_box": [
+       181,
+       445,
+       209,
+       485
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "R",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       107,
+       484,
+       137,
+       524
+      ],
+      "figure_box": [
+       109,
+       486,
+       135,
+       523
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       143,
+       484,
+       174,
+       524
+      ],
+      "figure_box": [
+       145,
+       485,
+       172,
+       523
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "repeat",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       107,
+       484,
+       137,
+       524
+      ],
+      "figure_box": [
+       109,
+       486,
+       135,
+       523
+      ],
+      "mirrored": false,
+      "repeat_of": 0
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       180,
+       484,
+       211,
+       524
+      ],
+      "figure_box": [
+       182,
+       486,
+       209,
+       523
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "DR",
+    "frames": [
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       190,
+       524,
+       217,
+       558
+      ],
+      "figure_box": [
+       192,
+       527,
+       215,
+       557
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       151,
+       524,
+       178,
+       558
+      ],
+      "figure_box": [
+       153,
+       527,
+       177,
+       556
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       227,
+       524,
+       255,
+       558
+      ],
+      "figure_box": [
+       229,
+       526,
+       253,
+       557
+      ],
+      "mirrored": true
+     }
+    ]
+   },
+   {
+    "direction": "D",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       76,
+       557,
+       103,
+       593
+      ],
+      "figure_box": [
+       77,
+       559,
+       101,
+       592
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       219,
+       557,
+       247,
+       593
+      ],
+      "figure_box": [
+       221,
+       559,
+       245,
+       592
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       183,
+       557,
+       210,
+       593
+      ],
+      "figure_box": [
+       185,
+       559,
+       208,
+       592
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       258,
+       557,
+       282,
+       593
+      ],
+      "figure_box": [
+       259,
+       559,
+       282,
+       593
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "DL",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       190,
+       524,
+       217,
+       558
+      ],
+      "figure_box": [
+       192,
+       527,
+       215,
+       557
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       151,
+       524,
+       178,
+       558
+      ],
+      "figure_box": [
+       153,
+       527,
+       177,
+       556
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       227,
+       524,
+       255,
+       558
+      ],
+      "figure_box": [
+       229,
+       526,
+       253,
+       557
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "L",
+    "frames": [
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       107,
+       484,
+       137,
+       524
+      ],
+      "figure_box": [
+       109,
+       486,
+       135,
+       523
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       143,
+       484,
+       174,
+       524
+      ],
+      "figure_box": [
+       145,
+       485,
+       172,
+       523
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "repeat",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       107,
+       484,
+       137,
+       524
+      ],
+      "figure_box": [
+       109,
+       486,
+       135,
+       523
+      ],
+      "mirrored": true,
+      "repeat_of": 0
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       180,
+       484,
+       211,
+       524
+      ],
+      "figure_box": [
+       182,
+       486,
+       209,
+       523
+      ],
+      "mirrored": true
+     }
+    ]
+   },
+   {
+    "direction": "UL",
+    "frames": [
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       102,
+       444,
+       134,
+       485
+      ],
+      "figure_box": [
+       104,
+       446,
+       132,
+       484
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       219,
+       444,
+       251,
+       485
+      ],
+      "figure_box": [
+       221,
+       445,
+       249,
+       484
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       178,
+       444,
+       212,
+       485
+      ],
+      "figure_box": [
+       181,
+       445,
+       209,
+       485
+      ],
+      "mirrored": true
+     }
+    ]
+   }
+  ],
+  "note": "kind: crop = cut from the sheet as drawn (real); mirror = a real crop flipped left to right; repeat = same frame as an earlier column of this row."
+ },
+ "investigator_fire.png": {
+  "cell": [
+   32,
+   32
+  ],
+  "rows": 8,
+  "columns": 2,
+  "row_meaning": [
+   "U",
+   "UR",
+   "R",
+   "DR",
+   "D",
+   "DL",
+   "L",
+   "UL"
+  ],
+  "column_meaning": [
+   "aim",
+   "muzzle flash"
+  ],
+  "anchor": {
+   "foot_row": 30,
+   "centre_x": 16
+  },
+  "scale": 0.7,
+  "rows_detail": [
+   {
+    "direction": "U",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       257,
+       402,
+       286,
+       445
+      ],
+      "figure_box": [
+       259,
+       405,
+       284,
+       444
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       257,
+       402,
+       286,
+       445
+      ],
+      "figure_box": [
+       259,
+       405,
+       284,
+       444
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     }
+    ]
+   },
+   {
+    "direction": "UR",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     }
+    ]
+   },
+   {
+    "direction": "R",
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       388,
+       425,
+       429,
+       475
+      ],
+      "figure_box": [
+       392,
+       432,
+       427,
+       472
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       436,
+       425,
+       481,
+       475
+      ],
+      "figure_box": [
+       439,
+       432,
+       478,
+       472
+      ],
+      "mirrored": false
+     }
+    ]
+   },
+   {
+    "direction": "DR",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": true,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": true,
+      "walk_column": 0
+     }
+    ]
+   },
+   {
+    "direction": "D",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       76,
+       557,
+       103,
+       593
+      ],
+      "figure_box": [
+       77,
+       559,
+       101,
+       592
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       76,
+       557,
+       103,
+       593
+      ],
+      "figure_box": [
+       77,
+       559,
+       101,
+       592
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     }
+    ]
+   },
+   {
+    "direction": "DL",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       75,
+       524,
+       103,
+       558
+      ],
+      "figure_box": [
+       76,
+       527,
+       101,
+       556
+      ],
+      "mirrored": false,
+      "walk_column": 0
+     }
+    ]
+   },
+   {
+    "direction": "L",
+    "frames": [
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       388,
+       425,
+       429,
+       475
+      ],
+      "figure_box": [
+       392,
+       432,
+       427,
+       472
+      ],
+      "mirrored": true
+     },
+     {
+      "kind": "mirror",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       436,
+       425,
+       481,
+       475
+      ],
+      "figure_box": [
+       439,
+       432,
+       478,
+       472
+      ],
+      "mirrored": true
+     }
+    ]
+   },
+   {
+    "direction": "UL",
+    "frames": [
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": true,
+      "walk_column": 0
+     },
+     {
+      "kind": "walk_reuse",
+      "real": false,
+      "sheet": "5-assest.png",
+      "box": [
+       141,
+       444,
+       172,
+       485
+      ],
+      "figure_box": [
+       143,
+       444,
+       171,
+       484
+      ],
+      "mirrored": true,
+      "walk_column": 0
+     }
+    ]
+   }
+  ],
+  "note": "The sheet draws firing facing right only. crop = real fire frame; mirror = the real fire frame flipped; walk_reuse = no fire art, walk column 0 of that direction."
+ },
+ "deepone.png": {
+  "cell": [
+   32,
+   32
+  ],
+  "rows": 1,
+  "columns": 5,
+  "row_meaning": [
+   "Deep One, facing as drawn"
+  ],
+  "anchor": {
+   "foot_row": 30,
+   "centre_x": 16
+  },
+  "scale": 0.56,
+  "rows_detail": [
+   {
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       684,
+       402,
+       740,
+       456
+      ],
+      "figure_box": [
+       687,
+       406,
+       734,
+       456
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       746,
+       402,
+       808,
+       456
+      ],
+      "figure_box": [
+       752,
+       406,
+       802,
+       456
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       811,
+       402,
+       869,
+       456
+      ],
+      "figure_box": [
+       816,
+       406,
+       864,
+       455
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       870,
+       402,
+       929,
+       456
+      ],
+      "figure_box": [
+       875,
+       407,
+       925,
+       456
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       930,
+       402,
+       984,
+       456
+      ],
+      "figure_box": [
+       933,
+       407,
+       979,
+       455
+      ],
+      "mirrored": false
+     }
+    ]
+   }
+  ]
+ },
+ "cultist.png": {
+  "cell": [
+   32,
+   32
+  ],
+  "rows": 1,
+  "columns": 5,
+  "row_meaning": [
+   "Cultist, facing as drawn"
+  ],
+  "anchor": {
+   "foot_row": 30,
+   "centre_x": 16
+  },
+  "scale": 0.5385,
+  "rows_detail": [
+   {
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       681,
+       460,
+       728,
+       512
+      ],
+      "figure_box": [
+       685,
+       460,
+       723,
+       512
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       740,
+       460,
+       802,
+       512
+      ],
+      "figure_box": [
+       746,
+       460,
+       796,
+       511
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       812,
+       460,
+       866,
+       512
+      ],
+      "figure_box": [
+       818,
+       460,
+       860,
+       512
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       869,
+       460,
+       919,
+       512
+      ],
+      "figure_box": [
+       875,
+       461,
+       913,
+       512
+      ],
+      "mirrored": false
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       925,
+       460,
+       984,
+       512
+      ],
+      "figure_box": [
+       932,
+       460,
+       978,
+       512
+      ],
+      "mirrored": false
+     }
+    ]
+   }
+  ]
+ },
+ "pickups.png": {
+  "cell": [
+   16,
+   16
+  ],
+  "rows": 1,
+  "columns": 6,
+  "row_meaning": [
+   "pickup icons"
+  ],
+  "column_meaning": [
+   "elder_sign",
+   "clarity_flask",
+   "soul_fragment",
+   "blood_chalice",
+   "revolver",
+   "thompson"
+  ],
+  "fit": 14,
+  "rows_detail": [
+   {
+    "frames": [
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       614,
+       902,
+       652,
+       960
+      ],
+      "figure_box": [
+       615,
+       914,
+       650,
+       949
+      ],
+      "mirrored": false,
+      "name": "elder_sign"
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "Cthulhu_ The Last Thought Asset Bible-2.png",
+      "box": [
+       386,
+       789,
+       436,
+       847
+      ],
+      "figure_box": [
+       391,
+       793,
+       430,
+       846
+      ],
+      "mirrored": false,
+      "name": "clarity_flask"
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       680,
+       902,
+       710,
+       960
+      ],
+      "figure_box": [
+       683,
+       913,
+       707,
+       950
+      ],
+      "mirrored": false,
+      "name": "soul_fragment"
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "5-assest.png",
+      "box": [
+       711,
+       902,
+       744,
+       960
+      ],
+      "figure_box": [
+       712,
+       910,
+       740,
+       952
+      ],
+      "mirrored": false,
+      "name": "blood_chalice"
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "Cthulhu_ The Last Thought Asset Bible-2.png",
+      "box": [
+       12,
+       789,
+       58,
+       820
+      ],
+      "figure_box": [
+       14,
+       792,
+       54,
+       816
+      ],
+      "mirrored": false,
+      "name": "revolver"
+     },
+     {
+      "kind": "crop",
+      "real": true,
+      "sheet": "Cthulhu_ The Last Thought Asset Bible-2.png",
+      "box": [
+       9,
+       825,
+       72,
+       856
+      ],
+      "figure_box": [
+       11,
+       829,
+       68,
+       852
+      ],
+      "mirrored": false,
+      "name": "thompson"
+     }
+    ]
+   }
+  ]
+ }
+}

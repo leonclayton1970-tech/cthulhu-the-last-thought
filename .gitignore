@@ -1,0 +1,7 @@
+# build output; the ROM set is rebuilt by `make`
+build/
+__pycache__/
+*.pyc
+# never commit a Neo Geo BIOS or any commercial ROM
+neogeo.zip
+*.neo
